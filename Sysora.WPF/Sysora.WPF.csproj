@@ -6,6 +6,27 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
+    <PackageIcon>sysora.png</PackageIcon>
+    <Product>Sysora</Product>
+    <Company>Technoto Group</Company>
+    <Authors>Sysora</Authors>
+    <Version>1.0.0</Version>
+    <PackageId>Sysora</PackageId>
+    <RootNamespace>Sysora.WPF</RootNamespace>
+    <AssemblyTitle>Sysora</AssemblyTitle>
+    <AssemblyName>Sysora</AssemblyName>
+    <ApplicationIcon>assets\icons\sysora.ico</ApplicationIcon>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="assets\icons\sysora.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="assets\icons\sysora.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
 
 </Project>

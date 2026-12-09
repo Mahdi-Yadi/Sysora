@@ -1,0 +1,73 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- Layout & Font -->
+    <FlowDirection x:Key="AppFlowDirection">LeftToRight</FlowDirection>
+    <FontFamily x:Key="AppFont">Segoe UI Variable Text, Segoe UI</FontFamily>
+    <FontFamily x:Key="AppDisplayFont">Segoe UI Variable Display, Segoe UI</FontFamily>
+
+    <!-- Brand & Sidebar -->
+    <sys:String x:Key="App_Tagline">Safe Windows tuning</sys:String>
+    <sys:String x:Key="Menu_Header">MENU</sys:String>
+    <sys:String x:Key="Nav_Overview">Overview</sys:String>
+    <sys:String x:Key="Nav_Optimize">Optimize</sys:String>
+    <sys:String x:Key="Nav_Cleaner">Cleaner</sys:String>
+    <sys:String x:Key="Nav_Startup">Startup</sys:String>
+
+    <!-- System Protection Card -->
+    <sys:String x:Key="Restore_Title">System Protection</sys:String>
+    <sys:String x:Key="Restore_Desc">Save a snapshot before applying deep tweaks.</sys:String>
+    <sys:String x:Key="Restore_Btn">Create restore point</sys:String>
+
+    <!-- Window Tooltips -->
+    <sys:String x:Key="Win_Minimize">Minimize</sys:String>
+    <sys:String x:Key="Win_Maximize">Maximize</sys:String>
+    <sys:String x:Key="Win_Close">Close</sys:String>
+    <sys:String x:Key="Lang_SwitchLabel">فارسی</sys:String>
+    <sys:String x:Key="Lang_SwitchTooltip">تغییر زبان به فارسی</sys:String>
+
+    <!-- Page: Overview -->
+    <sys:String x:Key="Overview_Title">System Overview</sys:String>
+    <sys:String x:Key="Overview_Subtitle">Real-time resource telemetry. Every optimization can be reverted cleanly with its toggle.</sys:String>
+    <sys:String x:Key="Stat_Memory">Memory in use</sys:String>
+    <sys:String x:Key="Stat_Disk">System drive free</sys:String>
+    <sys:String x:Key="Stat_Tweaks">Tweaks applied</sys:String>
+    <sys:String x:Key="Preset_Title">Recommended Safe Preset</sys:String>
+    <sys:String x:Key="Preset_Badge">Safe Mode</sys:String>
+    <sys:String x:Key="Preset_Desc">Applies all verified Safe tweaks to reduce background telemetry and improve responsiveness without affecting system stability.</sys:String>
+    <sys:String x:Key="Btn_ApplySafe">Apply all Safe tweaks</sys:String>
+    <sys:String x:Key="Btn_RevertAll">Revert everything</sys:String>
+
+    <!-- Page: Optimize -->
+    <sys:String x:Key="Optimize_Title">Optimize</sys:String>
+    <sys:String x:Key="Optimize_Subtitle">Fine-tune privacy, services, and Windows responsiveness.</sys:String>
+    <sys:String x:Key="Search_Tweaks">Filter tweaks...</sys:String>
+    <sys:String x:Key="Risk_Safe">Safe</sys:String>
+    <sys:String x:Key="Risk_Careful">Careful</sys:String>
+
+    <!-- Page: Cleaner -->
+    <sys:String x:Key="Cleaner_Title">System Cleaner</sys:String>
+    <sys:String x:Key="Cleaner_TotalFormat">{0} can be removed safely.</sys:String>
+    <sys:String x:Key="Btn_CleanNow">Clean now</sys:String>
+    <sys:String x:Key="Btn_Rescan">Rescan</sys:String>
+    <sys:String x:Key="Btn_EmptyRecycle">Empty Recycle Bin</sys:String>
+
+    <!-- Page: Startup -->
+    <sys:String x:Key="Startup_Title">Startup</sys:String>
+    <sys:String x:Key="Startup_Subtitle">Control applications and tasks launched when Windows starts.</sys:String>
+    <sys:String x:Key="Search_Startup">Filter startup items...</sys:String>
+
+    <!-- Status Messages -->
+    <sys:String x:Key="Status_Ready">Ready — All system changes are reversible.</sys:String>
+    <sys:String x:Key="Status_CreatingRestore">Creating restore point...</sys:String>
+    <sys:String x:Key="Status_RestoreCreated">Restore point created.</sys:String>
+    <sys:String x:Key="Status_RestoreFailed">Could not create a restore point (System Protection may be off, or one was made in the last 24 hours).</sys:String>
+    <sys:String x:Key="Status_SafeApplied">Safe tweaks applied. Some changes take effect after you sign out.</sys:String>
+    <sys:String x:Key="Status_RevertedAll">All tweaks reverted to Windows defaults.</sys:String>
+    <sys:String x:Key="Status_Scanning">Scanning...</sys:String>
+    <sys:String x:Key="Status_Cleaning">Cleaning...</sys:String>
+    <sys:String x:Key="Status_FreedFormat">Freed {0}. Files in use were skipped.</sys:String>
+    <sys:String x:Key="Status_RecycleEmptied">Recycle Bin emptied.</sys:String>
+
+</ResourceDictionary>

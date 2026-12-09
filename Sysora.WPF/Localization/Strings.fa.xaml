@@ -1,0 +1,73 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <!-- چیدمان راست‌به‌چپ و فونت فارسی -->
+    <FlowDirection x:Key="AppFlowDirection">RightToLeft</FlowDirection>
+    <FontFamily x:Key="AppFont">Vazirmatn, Segoe UI Variable Text, Tahoma</FontFamily>
+    <FontFamily x:Key="AppDisplayFont">Vazirmatn, Segoe UI Variable Display, Tahoma</FontFamily>
+
+    <!-- برند و منوی کناری -->
+    <sys:String x:Key="App_Tagline">بهینه‌سازی ایمن ویندوز</sys:String>
+    <sys:String x:Key="Menu_Header">فهرست بخش‌ها</sys:String>
+    <sys:String x:Key="Nav_Overview">نمای کلی</sys:String>
+    <sys:String x:Key="Nav_Optimize">بهینه‌سازی</sys:String>
+    <sys:String x:Key="Nav_Cleaner">پاک‌سازی</sys:String>
+    <sys:String x:Key="Nav_Startup">برنامه‌های آغازین</sys:String>
+
+    <!-- کارت نقطه بازیابی -->
+    <sys:String x:Key="Restore_Title">پشتیبان سیستم</sys:String>
+    <sys:String x:Key="Restore_Desc">پیش از اعمال تغییرات، یک نقطه بازیابی ذخیره کنید.</sys:String>
+    <sys:String x:Key="Restore_Btn">ساخت نقطه بازیابی</sys:String>
+
+    <!-- دکمه‌های پنجره و تغییر زبان -->
+    <sys:String x:Key="Win_Minimize">کوچک‌نمایی</sys:String>
+    <sys:String x:Key="Win_Maximize">بزرگ‌نمایی</sys:String>
+    <sys:String x:Key="Win_Close">بستن</sys:String>
+    <sys:String x:Key="Lang_SwitchLabel">EN</sys:String>
+    <sys:String x:Key="Lang_SwitchTooltip">Switch language to English</sys:String>
+
+    <!-- صفحه: نمای کلی -->
+    <sys:String x:Key="Overview_Title">نمای کلی سیستم</sys:String>
+    <sys:String x:Key="Overview_Subtitle">پایش زنده منابع سخت‌افزاری. تمامی بهینه‌سازی‌ها از طریق کلید مربوطه قابل بازگشت هستند.</sys:String>
+    <sys:String x:Key="Stat_Memory">حافظه رم در حال مصرف</sys:String>
+    <sys:String x:Key="Stat_Disk">فضای آزاد درایو ویندوز</sys:String>
+    <sys:String x:Key="Stat_Tweaks">تنظیمات اعمال‌شده</sys:String>
+    <sys:String x:Key="Preset_Title">پیکربندی ایمن پیشنهادی</sys:String>
+    <sys:String x:Key="Preset_Badge">حالت ایمن</sys:String>
+    <sys:String x:Key="Preset_Desc">تمامی بهینه‌سازی‌های تاییدشده و ایمن را برای کاهش پردازش‌های پس‌زمینه و افزایش سرعت پاسخ‌گویی بدون آسیب به پایداری ویندوز اعمال می‌کند.</sys:String>
+    <sys:String x:Key="Btn_ApplySafe">اعمال همه موارد ایمن</sys:String>
+    <sys:String x:Key="Btn_RevertAll">بازگردانی همه تنظیمات</sys:String>
+
+    <!-- صفحه: بهینه‌سازی -->
+    <sys:String x:Key="Optimize_Title">بهینه‌سازی ویندوز</sys:String>
+    <sys:String x:Key="Optimize_Subtitle">تنظیم حریم خصوصی، سرویس‌ها و سرعت پاسخ‌گویی سیستم‌عامل.</sys:String>
+    <sys:String x:Key="Search_Tweaks">جست‌وجو در تنظیمات...</sys:String>
+    <sys:String x:Key="Risk_Safe">ایمن</sys:String>
+    <sys:String x:Key="Risk_Careful">با احتیاط</sys:String>
+
+    <!-- صفحه: پاک‌سازی -->
+    <sys:String x:Key="Cleaner_Title">پاک‌سازی فایل‌های اضافی</sys:String>
+    <sys:String x:Key="Cleaner_TotalFormat">مقدار {0} قابل پاک‌سازی ایمن است.</sys:String>
+    <sys:String x:Key="Btn_CleanNow">پاک‌سازی اکنون</sys:String>
+    <sys:String x:Key="Btn_Rescan">بررسی دوباره</sys:String>
+    <sys:String x:Key="Btn_EmptyRecycle">تخلیه سطل بازیافت</sys:String>
+
+    <!-- صفحه: برنامه‌های آغازین -->
+    <sys:String x:Key="Startup_Title">برنامه‌های آغازین</sys:String>
+    <sys:String x:Key="Startup_Subtitle">مدیریت برنامه‌ها و وظایفی که هنگام بالا آمدن ویندوز اجرا می‌شوند.</sys:String>
+    <sys:String x:Key="Search_Startup">جست‌وجو در برنامه‌های آغازین...</sys:String>
+
+    <!-- پیام‌های نوار وضعیت -->
+    <sys:String x:Key="Status_Ready">آماده — تمامی تغییرات سیستم قابل بازگشت هستند.</sys:String>
+    <sys:String x:Key="Status_CreatingRestore">در حال ساخت نقطه بازیابی سیستم...</sys:String>
+    <sys:String x:Key="Status_RestoreCreated">نقطه بازیابی با موفقیت ساخته شد.</sys:String>
+    <sys:String x:Key="Status_RestoreFailed">ساخت نقطه بازیابی انجام نشد (ممکن است محافظت سیستم خاموش باشد یا در ۲۴ ساعت گذشته نقطه‌ای ساخته شده باشد).</sys:String>
+    <sys:String x:Key="Status_SafeApplied">تنظیمات ایمن اعمال شدند. برخی تغییرات پس از خروج و ورود دوباره به حساب کاربری اثر می‌کنند.</sys:String>
+    <sys:String x:Key="Status_RevertedAll">تمامی تنظیمات به حالت پیش‌فرض ویندوز بازگردانده شدند.</sys:String>
+    <sys:String x:Key="Status_Scanning">در حال بررسی فایل‌های قابل حذف...</sys:String>
+    <sys:String x:Key="Status_Cleaning">در حال پاک‌سازی...</sys:String>
+    <sys:String x:Key="Status_FreedFormat">مقدار {0} آزاد شد. فایل‌های در حال استفاده نادیده گرفته شدند.</sys:String>
+    <sys:String x:Key="Status_RecycleEmptied">سطل بازیافت تخلیه شد.</sys:String>
+
+</ResourceDictionary>
