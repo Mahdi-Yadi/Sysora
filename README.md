@@ -1,5 +1,10 @@
 # Sysora
 
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=flat-square&logo=windows)](https://technoto.org)
+[![Framework](https://img.shields.io/badge/.NET-WPF%20%2F%20C%23-512BD4?style=flat-square&logo=dotnet)](https://technoto.org)
+[![License](https://img.shields.io/badge/License-Open%20Source-2EA44F?style=flat-square)](LICENSE)
+[![Developer](https://img.shields.io/badge/By-Technoto-111827?style=flat-square)](https://technoto.org)
+
 **Sysora** is a free, lightweight, and open-source Windows optimization, privacy, and system cleanup utility built with C# and WPF by **[Technoto](https://technoto.org)**.
 
 Designed with transparency and safety in mind, Sysora inspects your live Windows configuration, classifies every tweak by risk level (`Safe` or `Careful`), and lets you apply or revert changes back to Windows defaults with a single click.
@@ -42,24 +47,24 @@ Sysora organizes system optimizations into three clear categories, reading real-
 ---
 
 ### 2. Startup Manager
-* View startup programs configured for both **Current User** (`HKCU\...\Run`) and **All Users** (`HKLM\...\Run`).
-* Enable or disable startup entries safely via Windows `StartupApproved` flags without deleting the underlying registry keys.
+- View startup programs configured for both **Current User** (`HKCU\...\Run`) and **All Users** (`HKLM\...\Run`).
+- Enable or disable startup entries safely via Windows `StartupApproved` flags without deleting the underlying registry keys.
 
 ### 3. System Junk & Temp Cleaner
 Calculates reclaimable disk space before cleaning and automatically skips locked or in-use files:
-* **User Temporary Files** (`%TEMP%`)
-* **Windows Temporary Files** (`%WINDIR%\Temp`)
-* **Crash Dumps** (`%LOCALAPPDATA%\CrashDumps`)
-* **Thumbnail Cache** (`thumbcache_*.db`)
-* **Windows Error Reports** (`%PROGRAMDATA%\Microsoft\Windows\WER`)
-* **One-Click Recycle Bin Cleanup** via native Windows Shell APIs (`SHEmptyRecycleBin`)
+- **User Temporary Files** (`%TEMP%`)
+- **Windows Temporary Files** (`%WINDIR%\Temp`)
+- **Crash Dumps** (`%LOCALAPPDATA%\CrashDumps`)
+- **Thumbnail Cache** (`thumbcache_*.db`)
+- **Windows Error Reports** (`%PROGRAMDATA%\Microsoft\Windows\WER`)
+- **One-Click Recycle Bin Cleanup** via native Windows Shell APIs (`SHEmptyRecycleBin`)
 
 ### 4. Real-Time Memory Monitoring
-* Tracks physical RAM usage (used/total GB) and overall memory load percentage in real time using native Windows APIs (`GlobalMemoryStatusEx`).
+- Tracks physical RAM usage (used/total GB) and overall memory load percentage in real time using native Windows APIs (`GlobalMemoryStatusEx`).
 
 ### 5. Bilingual Interface (English & Persian)
-* Supports instant runtime switching between **English (LTR)** and **Persian (RTL)**, including full localization of tweak titles, descriptions, categories, and cleaner targets.
-* User preferences are persisted automatically at `%LOCALAPPDATA%\Sysora\settings.json`.
+- Supports instant runtime switching between **English (LTR)** and **Persian (RTL)**, including full localization of tweak titles, descriptions, categories, and cleaner targets.
+- User preferences are persisted automatically at `%LOCALAPPDATA%\Sysora\settings.json`.
 
 ---
 
@@ -82,18 +87,22 @@ Sysora.WPF/
 │   └── Theme.xaml              # Application styling and theme definitions
 └── Views/
     └── MainWindow.xaml         # Primary desktop user interface
-Getting Started
-Prerequisites
-OS: Windows 10 or Windows 11
+```
 
-SDK / Runtime: .NET Desktop Runtime / .NET SDK (WPF)
+---
 
-Permissions: Running as Administrator is recommended so Sysora can apply machine-wide (HKLM) tweaks, toggle hibernation, and clean system-level temporary folders.
+## Getting Started
 
-Build & Run
-Bash
+### Prerequisites
+- **OS:** Windows 10 or Windows 11
+- **SDK / Runtime:** .NET Desktop Runtime / .NET SDK (WPF)
+- **Permissions:** Running as **Administrator** is recommended so Sysora can apply machine-wide (`HKLM`) tweaks, toggle hibernation, and clean system-level temporary folders.
+
+### Build & Run
+
+```bash
 # Clone the repository
-git clone [https://github.com/your-username/Sysora.git](https://github.com/your-username/Sysora.git)
+git clone [https://github.com/mahdi-yadi/Sysora.git](https://github.com/mahdi-yadi/Sysora.git)
 cd Sysora
 
 # Restore dependencies and build
@@ -101,29 +110,34 @@ dotnet build --configuration Release
 
 # Run the application
 dotnet run --project Sysora.WPF
-Safety & Transparency
-No Hidden Changes: Every tweak is explicitly defined in Core/Catalog.cs with clear descriptions and risk indicators.
+```
 
-Fully Reversible: Toggling any option off restores the original Windows default value or removes the custom policy key.
+---
 
-Non-Destructive Cleanup: Active files currently in use by Windows or running applications are safely skipped during cleanup.
+## Safety & Transparency
+- **No Hidden Changes:** Every tweak is explicitly defined in `Core/Catalog.cs` with clear descriptions and risk indicators.
+- **Fully Reversible:** Toggling any option off restores the original Windows default value or removes the custom policy key.
+- **Non-Destructive Cleanup:** Active files currently in use by Windows or running applications are safely skipped during cleanup.
 
-Contributing
+---
+
+## Contributing
 Contributions, bug reports, and feature suggestions are welcome!
 
-Fork the repository.
+1. Fork the repository.
+2. Create a feature branch (`git checkout -b feature/your-feature`).
+3. Commit your changes (`git commit -m "Add your feature"`).
+4. Push to the branch (`git push origin feature/your-feature`).
+5. Open a Pull Request.
 
-Create a feature branch (git checkout -b feature/your-feature).
+---
 
-Commit your changes (git commit -m "Add your feature").
+## License
+Sysora is free and open-source software developed by **[Technoto](https://technoto.org)**.  
+See the `LICENSE` file in this repository for full license terms.
 
-Push to the branch (git push origin feature/your-feature).
+---
 
-Open a Pull Request.
-
-License
-Sysora is free and open-source software developed by Technoto.
-
-See the LICENSE file in this repository for full license terms.
-
-Developed with ❤️ by Technoto
+<p align="center">
+  Developed with ❤️ by <a href="https://technoto.org"><strong>Technoto</strong></a>
+</p>
